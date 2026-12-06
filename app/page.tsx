@@ -141,7 +141,7 @@ export default function Home() {
 
       <section className="contact section-pad" id="contact">
         <div className="contact-left"><span className="eyebrow light"><span/> YOUR STORY STARTS HERE</span><h2>Let's make<br/><em>it unforgettable.</em></h2><p>Tell us a little about what you're dreaming up. We'd love to hear every detail.</p>
-          <div className="contact-details"><span>HAVE A QUICK QUESTION?</span><a href="mailto:hello@flawlez.com">hello@flawlez.com <ArrowUpRight size={15}/></a><span>FOLLOW ALONG</span><div className="socials"><a href="#" aria-label="Instagram"><Instagram/></a><a href="#" aria-label="Facebook"><Facebook/></a></div></div>
+          <div className="contact-details"><span>HAVE A QUICK QUESTION?</span><a href="mailto:Flawlezevents6@gmail.com">Flawlezevents6@gmail.com<ArrowUpRight size={15}/></a><span>FOLLOW ALONG</span><div className="socials"><a href="#" aria-label="Instagram"><Instagram/></a><a href="#" aria-label="Facebook"><Facebook/></a></div></div>
         </div>
         <form className="contact-form" onSubmit={(e) => { e.preventDefault(); setSent(true); }}>
           <div className="form-heading"><span>01 —  LET'S CONNECT</span><p>We'll be in touch personally.</p></div>
